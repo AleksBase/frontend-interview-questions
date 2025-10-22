@@ -10,3 +10,6 @@ console.log(true && false);
 console.log(false && true);
 console.log(1 && 0 && 5);
 console.log((1 && 5) || 7);
+console.log([] == '');
+console.log(null == undefined);
+console.log(undefined == '');
